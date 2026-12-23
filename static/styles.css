@@ -1,0 +1,22 @@
+:root{--ink:#14262f;--sea:#0b5d6b;--sand:#f6f1e7;--sun:#e8743b}
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 system-ui,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.2;margin:0 0 .5em}h1{font-size:clamp(2rem,6vw,3.4rem)}
+a{color:var(--sea)}.wrap{max-width:1040px;margin:auto;padding:0 20px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+header{border-bottom:1px solid #e5e0d5}.nav{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;padding-block:14px}
+.brand{font:700 1.25rem Georgia,serif;text-decoration:none;margin-right:auto}nav{display:flex;flex-wrap:wrap;gap:18px}nav a{text-decoration:none;color:var(--ink)}
+.btn{display:inline-block;background:#b4501c;color:#fff;border:0;border-radius:99px;padding:9px 20px;font:600 1rem system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn.big{padding:14px 30px;font-size:1.1rem}
+.hero{background:linear-gradient(160deg,#07414c,var(--sea) 55%,#2b8b8a);color:#fff;padding:72px 0}.hero p{max-width:620px;font-size:1.2rem}
+section{padding:52px 0}.alt{background:var(--sand)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{display:block;background:#fff;border:1px solid #e5e0d5;border-radius:14px;padding:22px;text-decoration:none;color:var(--ink)}.card:hover{border-color:var(--sun)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;padding-left:20px}
+details{border-bottom:1px solid #ddd;padding:12px 0}summary{font-weight:600;cursor:pointer}
+.prose{max-width:720px;padding-block:44px}.lead{font-size:1.2rem}
+form{display:grid;gap:16px}label{display:grid;gap:4px;font-weight:600}
+input,select,textarea{font:inherit;padding:11px;border:1px solid #b9b3a6;border-radius:8px;width:100%}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.check{display:flex;gap:10px;align-items:start;font-weight:400}.check input{width:auto;margin-top:6px}
+.hp{position:absolute;left:-9999px}.status{font-weight:600}
+footer{background:var(--ink);color:#dfe8ea;padding:32px 0}footer a{color:#fff}

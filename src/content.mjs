@@ -1,0 +1,66 @@
+export const trips = [
+  { slug: "honeymoons", name: "Honeymoons", blurb: "One big trip, planned once and planned well.",
+    title: "Honeymoon Travel Advisor", 
+    intro: "A honeymoon usually has a fixed date, a real budget and no room for a do-over. An advisor turns your ideas into a short list that fits all three.",
+    help: ["Compare islands, cities and safaris against your dates and weather tolerance", "Ask hotels about honeymoon amenities when booking", "Build connections that don't eat your first two days", "Keep one person to call if a flight or room falls through"],
+    ask: ["What is the rainy or storm season there on our dates?", "Which extras are guaranteed and which are on request?", "What happens to our deposit if we move the date?"] },
+  { slug: "cruises", name: "Cruises", blurb: "Line, ship, cabin and itinerary, sorted.",
+    title: "Cruise Travel Advisor",
+    intro: "Cruise lines differ far more than their ads suggest, and the cabin you pick changes the whole week. An advisor helps you choose the right ship before you choose a price.",
+    help: ["Match the ship to your age group, pace and budget", "Explain what the fare includes and what is billed on board", "Choose cabin location to limit noise and motion", "Arrange flights, pre-cruise hotel and transfers"],
+    ask: ["What is the total with gratuities, fees and drinks?", "When are final payment and the cancellation deadlines?", "What entry documents does each port require?"] },
+  { slug: "family-vacations", name: "Family vacations", blurb: "Trips that work for kids and grown-ups.",
+    title: "Family Vacation Travel Advisor",
+    intro: "Family trips succeed on details: nap times, room layouts, transfer length and who can eat what. An advisor checks those before you pay.",
+    help: ["Find rooms that really sleep your group", "Check kids' club ages and hours", "Plan theme park and resort days around your pace", "Coordinate grandparents and second households"],
+    ask: ["Are the children's ages priced correctly for our travel dates?", "What paperwork does a child need if one parent isn't traveling?", "How long is the airport transfer?"] },
+  { slug: "all-inclusive", name: "All-inclusive resorts", blurb: "Know what 'all' covers before you book.",
+    title: "All-Inclusive Resort Travel Advisor",
+    intro: "Two resorts at the same price can include very different things. An advisor reads the fine print and tells you which one matches how you actually vacation.",
+    help: ["Compare what is included: dining, drinks, activities, tips", "Separate adults-only, family and party-heavy properties", "Check beach and construction conditions", "Watch for resort credits with restrictions"],
+    ask: ["Which restaurants need reservations or cost extra?", "Is the beach swimmable at that time of year?", "Is any renovation scheduled during our stay?"] },
+  { slug: "europe", name: "Europe itineraries", blurb: "Trains, cities and pacing that make sense.",
+    title: "Europe Trip Travel Advisor",
+    intro: "The hard part of Europe isn't finding things to do. It's putting them in an order that doesn't have you packing every morning.",
+    help: ["Set a realistic number of stops", "Choose rail, air or car for each leg", "Reserve timed-entry sights early", "Plan arrival day around jet lag"],
+    ask: ["What entry authorization will we need on these dates?", "Which tickets are refundable?", "How much time does each transfer take door to door?"] },
+  { slug: "group-travel", name: "Group travel", blurb: "Reunions, weddings and retreats.",
+    title: "Group Travel Advisor",
+    intro: "Groups create their own work: different budgets, different airports and payments that trickle in. An advisor keeps the list so you don't have to.",
+    help: ["Negotiate room blocks and group rates where offered", "Collect payments and track deadlines", "Send everyone the same accurate information", "Handle late additions and drop-outs"],
+    ask: ["What is the minimum number and what if we fall below it?", "Who is financially liable for unsold rooms?", "When is each payment due?"] },
+];
+
+export const guides = [
+  { slug: "travel-advisor-vs-booking-online", title: "Travel Advisor or Booking Online: Which Fits Your Trip?",
+    desc: "When booking it yourself is enough, and when an independent travel advisor earns their place.",
+    sections: [
+      ["Book it yourself when", "The trip is simple: a direct flight, one hotel, flexible dates and little money at risk. An online booking tool does that well."],
+      ["Get an advisor when", "The trip has several moving parts, a fixed date, a large non-refundable payment or more than one household. The value is judgment before you book and a person to call when something changes."],
+      ["What to check either way", "Total price with taxes and fees, cancellation terms, entry requirements, and who you contact if a supplier cancels."] ] },
+  { slug: "travel-advisor-fees", title: "Do Travel Advisors Charge Fees?",
+    desc: "How independent travel advisors are usually paid, and what to ask before you agree.",
+    sections: [
+      ["Two ways advisors get paid", "Suppliers such as hotels, cruise lines and tour operators often pay a commission. Some advisors also charge a planning or consultation fee, especially for complex custom trips."],
+      ["Ask before planning starts", "Is there a fee? Is it refundable or credited toward the trip? What happens if you cancel? Get the answer in writing."],
+      ["Compare the whole value", "A fee can be worth it if the advisor saves you hours or catches a costly mistake. It is not a promise of a lower price."] ] },
+  { slug: "questions-to-ask-a-travel-advisor", title: "9 Questions to Ask a Travel Advisor Before You Book",
+    desc: "A short interview that shows whether an advisor is right for your trip.",
+    sections: [
+      ["Experience", "1. How often do you book this kind of trip? 2. Have you been there or worked with suppliers there? 3. Which host agency or consortium are you affiliated with?"],
+      ["Money", "4. What are your fees? 5. Who receives my payment? 6. What seller-of-travel registration covers this booking?"],
+      ["Support", "7. How do I reach you while traveling? 8. Who covers for you if you are away? 9. What do you recommend for travel insurance?"] ] },
+  { slug: "when-to-start-planning", title: "When Should You Start Planning a Trip?",
+    desc: "Rough planning lead times for big trips, and why earlier usually means more choice.",
+    sections: [
+      ["Start earliest for", "Holidays, school breaks, groups, safaris, expedition cruises and small hotels. A year ahead is not unusual."],
+      ["Give yourself several months for", "Honeymoons, international trips and summer travel. Passports and visas take time."],
+      ["Short on time?", "Stay flexible on dates or destination and say so in your request. It widens what an advisor can offer."] ] },
+];
+
+export const faqs = [
+  ["What is an independent travel advisor?", "A travel professional who runs their own practice, often affiliated with a host agency. You work with the same person from first call to return."],
+  ["How does matching work?", "You tell us about the trip. A person reads your request and connects you with an advisor whose focus fits it."],
+  ["Does it cost anything?", "Sending a request is free. An advisor may charge a planning fee; ask for any fee in writing before you agree."],
+  ["Am I committed to booking?", "No. You can decide after you talk with the advisor."],
+];
